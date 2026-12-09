@@ -1,6 +1,6 @@
 # Lazy-Panda
 
-<img width="636" height="500" alt="lazy" src="https://github.com/user-attachments/assets/f0df71e2-900f-4127-bc0e-b552880259a3" />
+<img width="360" height="360" alt="lazy" src="https://github.com/user-attachments/assets/f0df71e2-900f-4127-bc0e-b552880259a3" />
 
 
 Lazy-Panda is an advanced cyber security automation tool designed to simplify and accelerate network reconnaissance and vulnerability analysis. 
